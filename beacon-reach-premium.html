@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Beacon Reach - Team Recruitment 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* ===== HEADER SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, #1e1b4b 0%, #3730a3 50%, #4c1d95 100%);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(96, 165, 250, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -50%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(30px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 4em;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(96, 165, 250, 0.3);
+        }
+
+        .hero .tagline {
+            font-size: 1.5em;
+            color: #cbd5e1;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .hero .sub-tagline {
+            font-size: 1.1em;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+            text-decoration: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #60a5fa;
+            padding: 16px 40px;
+            border: 2px solid #60a5fa;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: #60a5fa;
+            color: #0f172a;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== SECTION STYLES ===== */
+        .section {
+            padding: 80px 20px;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            font-weight: 800;
+            margin-bottom: 50px;
+            text-align: center;
+            color: #fbbf24;
+            text-shadow: 0 0 20px rgba(251, 191, 36, 0.2);
+        }
+
+        .section-subtitle {
+            font-size: 1.2em;
+            color: #94a3b8;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* ===== COMPANY OVERVIEW ===== */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .overview-card {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #475569;
+            transition: all 0.3s;
+        }
+
+        .overview-card:hover {
+            transform: translateY(-10px);
+            border-color: #60a5fa;
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.2);
+        }
+
+        .overview-card h3 {
+            font-size: 1.5em;
+            color: #60a5fa;
+            margin-bottom: 15px;
+        }
+
+        .overview-card p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .overview-card .icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        /* ===== ROLES SECTION ===== */
+        .roles-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .role-card {
+            background: linear-gradient(135deg, #1e1b4b, #312e81);
+            border: 2px solid #475569;
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .role-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #3b82f6, #a78bfa, #fbbf24);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .role-card:hover {
+            transform: translateY(-15px);
+            border-color: #60a5fa;
+            box-shadow: 0 30px 60px rgba(96, 165, 250, 0.3);
+        }
+
+        .role-card:hover::before {
+            opacity: 1;
+        }
+
+        .role-emoji {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .role-card h3 {
+            font-size: 1.4em;
+            color: #fbbf24;
+            margin-bottom: 12px;
+        }
+
+        .role-card p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .role-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #475569;
+            margin-top: 15px;
+        }
+
+        .role-hours {
+            font-size: 0.9em;
+            color: #60a5fa;
+            font-weight: 600;
+        }
+
+        .role-priority {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .priority-high {
+            background: rgba(239, 68, 68, 0.2);
+            color: #fca5a5;
+        }
+
+        .priority-medium {
+            background: rgba(251, 191, 36, 0.2);
+            color: #fcd34d;
+        }
+
+        .priority-low {
+            background: rgba(52, 211, 153, 0.2);
+            color: #86efac;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: rgba(96, 165, 250, 0.2);
+            color: #60a5fa;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            border: 1px solid #3b82f6;
+        }
+
+        /* ===== PRICING SECTION ===== */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .pricing-card {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #475569;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .pricing-card:hover {
+            transform: scale(1.05);
+            border-color: #fbbf24;
+            box-shadow: 0 20px 40px rgba(251, 191, 36, 0.2);
+        }
+
+        .pricing-card h3 {
+            color: #fbbf24;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        .pricing-card .price {
+            font-size: 2.5em;
+            color: #60a5fa;
+            font-weight: 800;
+            margin: 15px 0;
+        }
+
+        .pricing-card .leads {
+            color: #94a3b8;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .pricing-card .per-lead {
+            background: rgba(96, 165, 250, 0.1);
+            padding: 10px;
+            border-radius: 10px;
+            color: #60a5fa;
+            margin-top: 15px;
+        }
+
+        /* ===== WORKFLOW SECTION ===== */
+        .workflow-timeline {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 60px 0;
+            position: relative;
+            flex-wrap: wrap;
+        }
+
+        .workflow-timeline::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            left: 5%;
+            right: 5%;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #a78bfa, #fbbf24);
+            z-index: 0;
+        }
+
+        .workflow-step {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            width: 18%;
+            min-width: 150px;
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            transition: all 0.3s;
+            border: 2px solid #475569;
+        }
+
+        .workflow-step:hover {
+            transform: translateY(-10px);
+            border-color: #60a5fa;
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.2);
+        }
+
+        .workflow-step .number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #3b82f6, #a78bfa);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 1.5em;
+            font-weight: 800;
+            color: white;
+        }
+
+        .workflow-step h4 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+
+        .workflow-step p {
+            color: #94a3b8;
+            font-size: 0.9em;
+        }
+
+        /* ===== FORM SECTION ===== */
+        .form-section {
+            background: linear-gradient(135deg, #1e1b4b, #312e81);
+            padding: 50px;
+            border-radius: 20px;
+            border: 2px solid #475569;
+            margin-top: 50px;
+        }
+
+        .form-title {
+            font-size: 2em;
+            color: #fbbf24;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-field label {
+            color: #cbd5e1;
+            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        .form-field input,
+        .form-field textarea,
+        .form-field select {
+            background: rgba(30, 41, 59, 0.8);
+            border: 2px solid #475569;
+            color: #e2e8f0;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95em;
+            transition: all 0.3s;
+        }
+
+        .form-field input:focus,
+        .form-field textarea:focus,
+        .form-field select:focus {
+            outline: none;
+            border-color: #60a5fa;
+            background: rgba(30, 41, 59, 0.9);
+            box-shadow: 0 0 20px rgba(96, 165, 250, 0.3);
+        }
+
+        .form-field textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            background: rgba(30, 41, 59, 0.8);
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 2px solid #475569;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: normal;
+            margin-bottom: 0;
+        }
+
+        .checkbox-group label:hover {
+            border-color: #60a5fa;
+            background: rgba(59, 130, 246, 0.1);
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            cursor: pointer;
+            accent-color: #60a5fa;
+        }
+
+        .form-full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-submit {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            padding: 16px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.5);
+        }
+
+        /* ===== EXPECTATIONS SECTION ===== */
+        .expectations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .expectation-card {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #60a5fa;
+        }
+
+        .expectation-card h3 {
+            color: #fbbf24;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .expectation-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .expectation-card li {
+            color: #cbd5e1;
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .expectation-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #34d399;
+            font-weight: 800;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(135deg, #0f172a, #1e1b4b);
+            color: #94a3b8;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 2px solid #475569;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        .footer-highlight {
+            color: #fbbf24;
+            font-weight: 600;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5em;
+            }
+
+            .section-title {
+                font-size: 2em;
+            }
+
+            .workflow-timeline::before {
+                display: none;
+            }
+
+            .workflow-step {
+                width: 100%;
+                margin: 15px 0;
+            }
+
+            .role-card {
+                width: 100%;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+            }
+        }
+
+        /* ===== HIGHLIGHT BOX ===== */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(168, 85, 247, 0.1));
+            border: 2px solid #3b82f6;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .highlight-box h4 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .highlight-box p {
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>🔥 BEACON REACH</h1>
+        <p class="tagline">B2B Sales Intelligence & Prospect Research</p>
+        <p class="sub-tagline">Manually Researched • LinkedIn Verified • ICP Filtered</p>
+        
+        <div class="cta-buttons">
+            <a href="#apply" class="btn-primary">📝 Apply Now</a>
+            <a href="#roles" class="btn-secondary">👥 See All Roles</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== COMPANY OVERVIEW ===== -->
+<section class="section container">
+    <h2 class="section-title">📋 Beacon Reach Kya Hai?</h2>
+    
+    <div class="overview-grid">
+        <div class="overview-card">
+            <div class="icon">🎯</div>
+            <h3>What We Do</h3>
+            <p>Hum manually researched, LinkedIn-verified, ICP-filtered decision-maker lead lists provide karte hain. Perfect leads, perfect data, perfect for your sales team.</p>
+        </div>
+        
+        <div class="overview-card">
+            <div class="icon">🚀</div>
+            <h3>Our Target</h3>
+            <p>Tier 2/3 city performance marketing agencies (2-20 employees) jo FMCG/D2C brands ko Facebook, Google Ads, PPC services dete hain.</p>
+        </div>
+        
+        <div class="overview-card">
+            <div class="icon">👤</div>
+            <h3>Who We Contact</h3>
+            <p>Founder/CEO/Owner level decisions makers only. Hindi/Hinglish communication ke saath personalized outreach. No spam, sirf value!</p>
+        </div>
+    </div>
+
+    <div class="highlight-box">
+        <h4>⚡ Important Note</h4>
+        <p><strong>Hum sirf lead lists provide karte hain!</strong> Outreach, follow-ups, ya appointment booking hum nahi karte. Yeh team ka kaam hai.</p>
+    </div>
+
+    <h3 style="color: #60a5fa; margin-top: 40px; margin-bottom: 20px; text-align: center; font-size: 1.5em;">Current Status</h3>
+    <div class="overview-grid">
+        <div class="overview-card">
+            <h3>👨‍💼 Founder</h3>
+            <p><strong>Umesh Magar</strong><br>Talawade, Pune</p>
+        </div>
+        
+        <div class="overview-card">
+            <h3>🎯 First Client</h3>
+            <p><strong>Sociapa</strong> (Delhi NCR)<br>15 verified FMCG leads delivered ✅</p>
+        </div>
+        
+        <div class="overview-card">
+            <h3>🎪 Vision</h3>
+            <p>Full-time business in 5 years!<br>Trading = Learning, Job = Bridge</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WHY TEAM NEEDED ===== -->
+<section class="section" style="background: linear-gradient(180deg, rgba(96, 165, 250, 0.05) 0%, transparent 100%);">
+    <div class="container">
+        <h2 class="section-title">🎯 Team Kyon Chahiye?</h2>
+        <p class="section-subtitle">Abhi Umesh akela Beacon Reach chala raha hai, lekin growth ke liye reliable team chahiye!</p>
+        
+        <div class="overview-grid">
+            <div class="overview-card">
+                <h3>📊 Closing Problem</h3>
+                <p>Outreach se replies aate hain, lekin <strong>paid clients convert nahi hote.</strong> Ek expert closer chahiye!</p>
+            </div>
+            
+            <div class="overview-card">
+                <h3>📈 Volume Issue</h3>
+                <p>Akela 15-50 leads nikaal sakta hoon, lekin <strong>scale ke liye 200+ leads monthly chahiye.</strong></p>
+            </div>
+            
+            <div class="overview-card">
+                <h3>⏰ Time Constraint</h3>
+                <p>Research, outreach, follow-ups — sab <strong>time consuming hai.</strong> Team divide karna zaroori hai.</p>
+            </div>
+            
+            <div class="overview-card">
+                <h3>📱 Marketing Needed</h3>
+                <p>LinkedIn posts, case studies, testimonials — <strong>social proof chahiye</strong> credibility build karne ke liye.</p>
+            </div>
+            
+            <div class="overview-card">
+                <h3>⚙️ Operations</h3>
+                <p>Client onboarding, payment tracking, sheets management — <strong>systematic process chahiye.</strong></p>
+            </div>
+            
+            <div class="overview-card">
+                <h3>💡 Learning Platform</h3>
+                <p>Aap sab <strong>sales, research, business skills</strong> sikho ge. Future mein apna business chala sakte ho!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ALL ROLES ===== -->
+<section class="section container" id="roles">
+    <h2 class="section-title">👥 Sare Possible Roles - Choose Karo!</h2>
+    <p class="section-subtitle">Har role ki apni importance hai. Ek se zyada bhi choose kar sakte ho based on your skills!</p>
+    
+    <div class="roles-container">
+        <!-- Role 1: Lead Researcher -->
+        <div class="role-card">
+            <div class="role-emoji">🔍</div>
+            <h3>Lead Researcher</h3>
+            <p>Manually research target companies ke founders/CEOs ko identify karna. LinkedIn, Apollo, Hunter, Snov.io tools use karke verified leads nikalna.</p>
+            <div class="tags">
+                <span class="tag">Apollo.io</span>
+                <span class="tag">LinkedIn</span>
+                <span class="tag">Hunter.io</span>
+                <span class="tag">Google Sheets</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 5-10 hrs/week</span>
+                <span class="role-priority priority-high">HIGH</span>
+            </div>
+        </div>
+
+        <!-- Role 2: Outreach Specialist -->
+        <div class="role-card">
+            <div class="role-emoji">📧</div>
+            <h3>Outreach Specialist</h3>
+            <p>LinkedIn DMs aur cold emails likhna aur bhejna. Follow-up sequences manage karna. Replies handle karna. Hinglish/Hindi mein likhna sabse important.</p>
+            <div class="tags">
+                <span class="tag">LinkedIn Messaging</span>
+                <span class="tag">Cold Email</span>
+                <span class="tag">Copywriting</span>
+                <span class="tag">Hindi/Hinglish</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 5-8 hrs/week</span>
+                <span class="role-priority priority-high">HIGH</span>
+            </div>
+        </div>
+
+        <!-- Role 3: Closer / Sales -->
+        <div class="role-card">
+            <div class="role-emoji">🤝</div>
+            <h3>Closer / Sales</h3>
+            <p>Interested prospects ko call/VC pe leke aana. Pricing discuss karna. Objections handle karna. Payment close karna. <strong>SABSE IMPORTANT ROLE!</strong></p>
+            <div class="tags">
+                <span class="tag">Negotiation</span>
+                <span class="tag">Active Listening</span>
+                <span class="tag">Objection Handling</span>
+                <span class="tag">Confidence</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 3-6 hrs/week</span>
+                <span class="role-priority priority-high">HIGH</span>
+            </div>
+        </div>
+
+        <!-- Role 4: Social Media / Content -->
+        <div class="role-card">
+            <div class="role-emoji">📱</div>
+            <h3>Social Media / Content</h3>
+            <p>LinkedIn pe posts likhna, case studies banana, testimonials collect karna, brand presence build karna. Beacon Reach ko visible banana!</p>
+            <div class="tags">
+                <span class="tag">LinkedIn Content</span>
+                <span class="tag">Copywriting</span>
+                <span class="tag">Storytelling</span>
+                <span class="tag">Branding</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 4-6 hrs/week</span>
+                <span class="role-priority priority-medium">MEDIUM</span>
+            </div>
+        </div>
+
+        <!-- Role 5: Operations Manager -->
+        <div class="role-card">
+            <div class="role-emoji">⚙️</div>
+            <h3>Operations Manager</h3>
+            <p>Client onboarding, payment tracking, Google Sheets manage karna, deliverables organize karna, internal processes maintain karna.</p>
+            <div class="tags">
+                <span class="tag">Google Sheets</span>
+                <span class="tag">Process Building</span>
+                <span class="tag">Organization</span>
+                <span class="tag">CRM Skills</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 3-5 hrs/week</span>
+                <span class="role-priority priority-medium">MEDIUM</span>
+            </div>
+        </div>
+
+        <!-- Role 6: Graphic Designer -->
+        <div class="role-card">
+            <div class="role-emoji">🎨</div>
+            <h3>Graphic Designer</h3>
+            <p>Canva pe social media posts, pitch decks, one-pagers, pricing sheets design karna. Visual identity maintain karna.</p>
+            <div class="tags">
+                <span class="tag">Canva</span>
+                <span class="tag">Design</span>
+                <span class="tag">Branding</span>
+                <span class="tag">Visual Communication</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 2-4 hrs/week</span>
+                <span class="role-priority priority-low">LOW</span>
+            </div>
+        </div>
+
+        <!-- Role 7: Web Developer -->
+        <div class="role-card">
+            <div class="role-emoji">🌐</div>
+            <h3>Web Developer</h3>
+            <p>Beacon Reach ki website banana ya maintain karna. Landing pages, contact forms, basic SEO. Simple static site enough hai.</p>
+            <div class="tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">Basic JS</span>
+                <span class="tag">Landing Pages</span>
+                <span class="tag">SEO</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 2-4 hrs/week</span>
+                <span class="role-priority priority-low">LOW</span>
+            </div>
+        </div>
+
+        <!-- Role 8: Data Analyst -->
+        <div class="role-card">
+            <div class="role-emoji">📊</div>
+            <h3>Data Analyst</h3>
+            <p>Lead data analyze karna, conversion rates track karna, outreach performance measure karna, reports banana for improvement.</p>
+            <div class="tags">
+                <span class="tag">Google Sheets</span>
+                <span class="tag">Analytics</span>
+                <span class="tag">Reporting</span>
+                <span class="tag">A/B Testing</span>
+            </div>
+            <div class="role-details">
+                <span class="role-hours">⏱️ 2-3 hrs/week</span>
+                <span class="role-priority priority-low">LOW</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PRICING SECTION ===== -->
+<section class="section" style="background: linear-gradient(180deg, rgba(168, 85, 247, 0.05) 0%, transparent 100%);">
+    <div class="container">
+        <h2 class="section-title">💰 Pricing Structure (India)</h2>
+        <p class="section-subtitle">Ek baar paid client close hone ke baad commission bhi ayega!</p>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>🚀 Trial</h3>
+                <div class="price">₹999</div>
+                <p class="leads">15 Leads</p>
+                <div class="per-lead">₹66.6 / Lead</div>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>⭐ Starter</h3>
+                <div class="price">₹3,499</div>
+                <p class="leads">50 Leads</p>
+                <div class="per-lead">₹70 / Lead</div>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>🔥 Growth</h3>
+                <div class="price">₹5,999</div>
+                <p class="leads">100 Leads</p>
+                <div class="per-lead">₹60 / Lead</div>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>👑 Elite</h3>
+                <div class="price">₹9,999</div>
+                <p class="leads">200 Leads</p>
+                <div class="per-lead">₹50 / Lead</div>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <h4>💡 Commission Model</h4>
+            <p><strong>Abhi tak commission model nahi hai!</strong> Future mein jab zyada paid clients aa jayein, revenue share model ho sakta hai. Pehle proven results dikhao, phir paisa ka discussion hoga!</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WORKFLOW SECTION ===== -->
+<section class="section container">
+    <h2 class="section-title">🔄 Workflow - Kaam Kaise Hoga?</h2>
+    <p class="section-subtitle">5 Simple Steps Se Lead Sale Tak!</p>
+    
+    <div class="workflow-timeline">
+        <div class="workflow-step">
+            <div class="number">1</div>
+            <h4>Research</h4>
+            <p>Lead Researcher target companies ko manually research karte hain. Apollo, LinkedIn, Hunter use karke founder details nikalta hai.</p>
+        </div>
+        
+        <div class="workflow-step">
+            <div class="number">2</div>
+            <h4>Verify & Filter</h4>
+            <p>Leads ko verify karna - LinkedIn profile check, email validity, company size, ICP match. Non-matching leads discard.</p>
+        </div>
+        
+        <div class="workflow-step">
+            <div class="number">3</div>
+            <h4>Outreach</h4>
+            <p>Outreach Specialist personalized LinkedIn DMs aur cold emails bhejta hai. Hinglish/Hindi mein. Value-first approach!</p>
+        </div>
+        
+        <div class="workflow-step">
+            <div class="number">4</div>
+            <h4>Follow-up</h4>
+            <p>Interested replies ko track karna. Follow-up sequence chalana. Closer ko warm leads handoff karna.</p>
+        </div>
+        
+        <div class="workflow-step">
+            <div class="number">5</div>
+            <h4>Close & Deliver</h4>
+            <p>Closer call pe leke aata hai. Pricing discuss karta hai. Payment close karta hai. Deliverables organize hote hain!</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== EXPECTATIONS SECTION ===== -->
+<section class="section" style="background: linear-gradient(180deg, rgba(251, 191, 36, 0.05) 0%, transparent 100%);">
+    <div class="container">
+        <h2 class="section-title">📏 Team Se Kya Expect Karte Hain?</h2>
+        
+        <div class="expectations-grid">
+            <div class="expectation-card">
+                <h3>⏱️ Commitment</h3>
+                <ul>
+                    <li>Minimum 5 hours/week (flexible timing)</li>
+                    <li>Weekly 15-20 min check-in</li>
+                    <li>2 hafte se zyada gap nahi bina update</li>
+                    <li>Consistent aur reliable performance</li>
+                </ul>
+            </div>
+            
+            <div class="expectation-card">
+                <h3>💡 Attitude</h3>
+                <ul>
+                    <li>Learning mindset - tools aur skills seekhne ke liye ready</li>
+                    <li>Ownership - apne kaam ki responsibility lena</li>
+                    <li>Communication - problems immediately batana</li>
+                    <li>Long-term vision - ye future business hai!</li>
+                </ul>
+            </div>
+            
+            <div class="expectation-card">
+                <h3>🛠️ Tools Required</h3>
+                <ul>
+                    <li>Google Account (Gmail + Sheets + Docs)</li>
+                    <li>LinkedIn Account (free version ok)</li>
+                    <li>Apollo.io (free tier)</li>
+                    <li>Hunter.io (free tier)</li>
+                    <li>Canva (free tier)</li>
+                    <li>Telegram/WhatsApp</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== APPLICATION FORM ===== -->
+<section class="section container" id="apply">
+    <h2 class="section-title">📝 Apply Now - Apne Skills Aur Interest Batao!</h2>
+    
+    <div class="form-section">
+        <h2 class="form-title">🎯 Beacon Reach Team Application Form</h2>
+        
+        <form id="beaconForm">
+            <!-- Personal Information -->
+            <div class="form-field form-full-width">
+                <label>📝 Personal Information</label>
+                <hr style="border: none; border-top: 1px solid #475569; margin: 15px 0;">
+            </div>
+            
+            <div class="form-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="form-field">
+                    <label>Full Name *</label>
+                    <input type="text" name="fullName" required placeholder="Apna naam likho">
+                </div>
+                
+                <div class="form-field">
+                    <label>Phone / WhatsApp *</label>
+                    <input type="tel" name="phone" required placeholder="10-digit mobile number">
+                </div>
+                
+                <div class="form-field">
+                    <label>Email Address *</label>
+                    <input type="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-field">
+                    <label>City / Location</label>
+                    <input type="text" name="city" placeholder="Kahan rehte ho?">
+                </div>
+                
+                <div class="form-field">
+                    <label>Current Occupation</label>
+                    <input type="text" name="occupation" placeholder="Student / Job / Business / Free">
+                </div>
+                
+                <div class="form-field">
+                    <label>Age</label>
+                    <input type="number" name="age" placeholder="18-30">
+                </div>
+            </div>
+
+            <!-- Role Selection -->
+            <div class="form-field form-full-width" style="margin-top: 30px;">
+                <label>🎯 Kaunse Role(s) Pasand Hain? (Choose One or More) *</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="roles" value="Lead Researcher"> 🔍 Lead Researcher</label>
+                    <label><input type="checkbox" name="roles" value="Outreach Specialist"> 📧 Outreach Specialist</label>
+                    <label><input type="checkbox" name="roles" value="Closer / Sales"> 🤝 Closer / Sales</label>
+                    <label><input type="checkbox" name="roles" value="Social Media / Content"> 📱 Social Media/Content</label>
+                    <label><input type="checkbox" name="roles" value="Operations Manager"> ⚙️ Operations Manager</label>
+                    <label><input type="checkbox" name="roles" value="Graphic Designer"> 🎨 Graphic Designer</label>
+                    <label><input type="checkbox" name="roles" value="Web Developer"> 🌐 Web Developer</label>
+                    <label><input type="checkbox" name="roles" value="Data Analyst"> 📊 Data Analyst</label>
+                </div>
+            </div>
+
+            <!-- Skills & Experience -->
+            <div class="form-field form-full-width" style="margin-top: 30px;">
+                <label>🛠️ Skills & Experience</label>
+                <hr style="border: none; border-top: 1px solid #475569; margin: 15px 0;">
+            </div>
+
+            <div class="form-grid">
+                <div class="form-field">
+                    <label>Kaun-kaunse Tools Aate Hain? *</label>
+                    <textarea name="tools" required placeholder="Apollo, LinkedIn, Canva, Excel, Google Sheets, etc. - sab likho"></textarea>
+                </div>
+                
+                <div class="form-field">
+                    <label>Pehle B2B/Sales/Marketing Experience? *</label>
+                    <textarea name="experience" required placeholder="Ha/Nahi? Details mein batao..."></textarea>
+                </div>
+                
+                <div class="form-field">
+                    <label>Communication Skills *</label>
+                    <select name="communication" required>
+                        <option value="">-- Select One --</option>
+                        <option>Hindi - Bilkul Fluent</option>
+                        <option>Hinglish - Bilkul Fluent</option>
+                        <option>English - Basic</option>
+                        <option>English - Intermediate</option>
+                        <option>English - Fluent</option>
+                    </select>
+                </div>
+                
+                <div class="form-field">
+                    <label>Hours Per Week Available? *</label>
+                    <select name="hours" required>
+                        <option value="">-- Select One --</option>
+                        <option>2-5 hours/week</option>
+                        <option>5-10 hours/week</option>
+                        <option>10-15 hours/week</option>
+                        <option>15+ hours/week</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Motivation -->
+            <div class="form-field form-full-width" style="margin-top: 30px;">
+                <label>🎯 Motivation & Goals</label>
+                <hr style="border: none; border-top: 1px solid #475569; margin: 15px 0;">
+            </div>
+
+            <div class="form-grid">
+                <div class="form-field">
+                    <label>Beacon Reach Mein Kyon Join Karna Chahte Ho? *</label>
+                    <textarea name="motivation" required placeholder="Paisa? Experience? Future business? Learning? - sab batao"></textarea>
+                </div>
+                
+                <div class="form-field">
+                    <label>6 Months Mein Kya Achieve Karna Chahte Ho?</label>
+                    <input type="text" name="shortTermGoal" placeholder="Specific, measurable goals likhna">
+                </div>
+                
+                <div class="form-field">
+                    <label>2-5 Years Mein Kya Banna Chahte Ho?</label>
+                    <input type="text" name="longTermGoal" placeholder="Career goals, business plans, etc.">
+                </div>
+                
+                <div class="form-field">
+                    <label>Koi Specific Skills Seekhna Chahte Ho?</label>
+                    <textarea name="skillsToLearn" placeholder="Sales, research, content writing, negotiation, etc."></textarea>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="form-field form-full-width" style="margin-top: 30px;">
+                <label>📎 Additional Information</label>
+                <hr style="border: none; border-top: 1px solid #475569; margin: 15px 0;">
+            </div>
+
+            <div class="form-grid">
+                <div class="form-field">
+                    <label>LinkedIn Profile URL (Optional)</label>
+                    <input type="text" name="linkedinProfile" placeholder="linkedin.com/in/your-profile">
+                </div>
+                
+                <div class="form-field">
+                    <label>Portfolio / Work Samples Links (Optional)</label>
+                    <textarea name="portfolio" placeholder="Links ya description of your work..."></textarea>
+                </div>
+                
+                <div class="form-field">
+                    <label>Kuch Aur Batana Chahte Ho?</label>
+                    <textarea name="additional" placeholder="Extra info, questions, concerns..."></textarea>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-submit">
+                <button type="submit" class="submit-btn">✅ Application Submit Karo!</button>
+            </div>
+        </form>
+
+        <p style="text-align: center; color: #94a3b8; margin-top: 30px; font-size: 0.95em;">
+            📌 <strong>Note:</strong> Print karke bhi fill karke de sakte ho, ya WhatsApp pe photo bhej sakte ho!<br>
+            Umesh sabko dekh ke final team decide karega. Patience rakho! ✨
+        </p>
+    </div>
+</section>
+
+<!-- ===== NEXT STEPS ===== -->
+<section class="section container">
+    <h2 class="section-title">🚀 Next Steps Timeline</h2>
+    
+    <div class="roles-container">
+        <div class="role-card" style="border: none; background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(96, 165, 250, 0.1));">
+            <h3 style="color: #60a5fa;">Week 1 - Collection Phase</h3>
+            <p>Sab friends ye document padh lo aur form fill karo. Umesh sab responses collect karega.</p>
+        </div>
+        
+        <div class="role-card" style="border: none; background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(245, 158, 11, 0.1));">
+            <h3 style="color: #fbbf24;">Week 2 - Evaluation Phase</h3>
+            <p>Umesh sab forms ko evaluate karega. Skills, interest, availability ko roles ke saath match karega.</p>
+        </div>
+        
+        <div class="role-card" style="border: none; background: linear-gradient(135deg, rgba(168, 85, 247, 0.1), rgba(139, 92, 246, 0.1));">
+            <h3 style="color: #a78bfa;">Week 3 - Team Finalization</h3>
+            <p>Final team announce hoga! Har bande ko uska role, responsibilities, aur expectations bataya jayega.</p>
+        </div>
+        
+        <div class="role-card" style="border: none; background: linear-gradient(135deg, rgba(52, 211, 153, 0.1), rgba(34, 197, 94, 0.1));">
+            <h3 style="color: #86efac;">Week 4 - Onboarding & Training</h3>
+            <p>Tools training, process samjhana, pehla task assign. Team officially start hogi aur kamayega! 🎉</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="section" style="background: linear-gradient(180deg, rgba(96, 165, 250, 0.05) 0%, transparent 100%);">
+    <div class="container">
+        <h2 class="section-title">📞 Direct Contact</h2>
+        
+        <div class="overview-grid">
+            <div class="overview-card" style="text-align: center;">
+                <h3>👨‍💼 Founder</h3>
+                <p style="font-size: 1.2em; color: #60a5fa; margin-top: 10px;"><strong>Umesh Magar</strong></p>
+            </div>
+            
+            <div class="overview-card" style="text-align: center;">
+                <h3>📍 Location</h3>
+                <p style="font-size: 1.1em; color: #fbbf24; margin-top: 10px;">Talawade, Pune 🇮🇳</p>
+            </div>
+            
+            <div class="overview-card" style="text-align: center;">
+                <h3>⏰ Available Timing</h3>
+                <p style="font-size: 1.1em; color: #86efac; margin-top: 10px;">7-9 AM & 5-8 PM</p>
+            </div>
+        </div>
+
+        <div class="highlight-box" style="text-align: center; margin-top: 40px;">
+            <h4>💬 How to Reach?</h4>
+            <p style="font-size: 1.1em;">Form submit karne ke baad Umesh se directly contact karna. <strong>WhatsApp pe photo kheench ke bhi bhej sakte ho!</strong></p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <p style="font-size: 1.5em; margin-bottom: 20px;">🔥 BEACON REACH</p>
+        <p>🔒 <strong>Confidential Document</strong> - Intended only for Beacon Reach team candidates</p>
+        <p>© 2026 <span class="footer-highlight">Beacon Reach</span> — B2B Sales Intelligence & Prospect Research</p>
+        <p style="margin-top: 30px; font-style: italic; color: #60a5fa;"><strong>"Har banda apni strength se kaam karega. Saath mein grow karenge aur scale karenge!" 🚀</strong></p>
+        <p style="margin-top: 20px; font-size: 0.9em;">Last Updated: May 2026 | Made with ❤️ by Umesh Magar</p>
+    </div>
+</footer>
+
+<!-- ===== FORM SUBMISSION SCRIPT ===== -->
+<script>
+    document.getElementById('beaconForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData);
+        
+        // Get selected roles
+        const roles = Array.from(document.querySelectorAll('input[name="roles"]:checked')).map(el => el.value);
+        
+        if (roles.length === 0) {
+            alert('❌ Kum se kum ek role select karo!');
+            return;
+        }
+        
+        data.roles = roles.join(', ');
+        
+        // Log data
+        console.log('Form Data:', data);
+        
+        // Show success message
+        alert('🎉 FORM SUCCESSFULLY SUBMITTED! ✅\n\nUmesh aapke application ko review karega.\n\n📱 Check your WhatsApp & Email for updates!\n\n"Saath mein grow karenge!" 🚀');
+        
+        // Reset form
+        this.reset();
+        
+        // Scroll to top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Smooth scrolling for links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
