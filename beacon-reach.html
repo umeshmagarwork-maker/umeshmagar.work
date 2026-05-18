@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beacon Reach — Team Collaboration & Skill Mapping</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0e1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #111827;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            border: 1px solid #1e3a5f;
+        }
+        .header h1 {
+            font-size: 2.2em;
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+        .section {
+            background: #111827;
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border: 1px solid #1e293b;
+        }
+        .section h2 {
+            color: #fbbf24;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #1e3a5f;
+        }
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .skill-card {
+            background: #1e293b;
+            border-radius: 10px;
+            padding: 18px;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+        }
+        .form-section {
+            background: #0f172a;
+            border: 2px dashed #334155;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        .form-field {
+            margin-bottom: 15px;
+        }
+        .form-field label {
+            display: block;
+            color: #94a3b8;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        .form-field input, .form-field textarea, .form-field select {
+            width: 100%;
+            padding: 10px 14px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #e2e8f0;
+            font-size: 0.95em;
+            font-family: inherit;
+        }
+        .btn {
+            background: #3b82f6;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto 0;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #2563eb;
+        }
+        ul, li {
+            margin-left: 20px;
+            color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔥 Beacon Reach</h1>
+            <p class="subtitle">Team Collaboration & Skill Mapping</p>
+            <p class="subtitle">B2B Sales Intelligence & Prospect Research</p>
+        </div>
+
+        <div class="section">
+            <h2>📋 Company Overview</h2>
+            <p>Beacon Reach ek B2B Sales Intelligence & Prospect Research company hai. Hum manually researched, LinkedIn-verified, ICP-filtered decision-maker lead lists deliver karte hain via Google Sheets.</p>
+            <h3>Current Status</h3>
+            <ul>
+                <li><strong>Founder:</strong> Umesh Magar (Talawade, Pune)</li>
+                <li><strong>Target:</strong> Tier 2/3 city performance marketing agencies (2-20 employees)</li>
+                <li><strong>Focus:</strong> Founder/CEO/Owner only | Hindi/Hinglish outreach</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>👥 All Available Roles</h2>
+            <div class="skill-grid">
+                <div class="skill-card">
+                    <h4>🔍 Lead Researcher</h4>
+                    <p>Manually research target companies for founders/CEOs using LinkedIn, Apollo, Hunter tools.</p>
+                    <p><strong>Time:</strong> 5-10 hrs/week | <strong>Priority:</strong> HIGH</p>
+                </div>
+                <div class="skill-card">
+                    <h4>📧 Outreach Specialist</h4>
+                    <p>Write and send personalized LinkedIn DMs and cold emails. Handle follow-ups.</p>
+                    <p><strong>Time:</strong> 5-8 hrs/week | <strong>Priority:</strong> HIGH</p>
+                </div>
+                <div class="skill-card">
+                    <h4>🤝 Closer / Sales</h4>
+                    <p>Call/VC with prospects. Discuss pricing. Handle objections. Close payment.</p>
+                    <p><strong>Time:</strong> 3-6 hrs/week | <strong>Priority:</strong> HIGH</p>
+                </div>
+                <div class="skill-card">
+                    <h4>📱 Social Media / Content</h4>
+                    <p>Write LinkedIn posts, create case studies, build brand presence.</p>
+                    <p><strong>Time:</strong> 4-6 hrs/week | <strong>Priority:</strong> MEDIUM</p>
+                </div>
+                <div class="skill-card">
+                    <h4>⚙️ Operations Manager</h4>
+                    <p>Client onboarding, payment tracking, Google Sheets management.</p>
+                    <p><strong>Time:</strong> 3-5 hrs/week | <strong>Priority:</strong> MEDIUM</p>
+                </div>
+                <div class="skill-card">
+                    <h4>🎨 Graphic Designer</h4>
+                    <p>Design social media posts, pitch decks, pricing sheets using Canva.</p>
+                    <p><strong>Time:</strong> 2-4 hrs/week | <strong>Priority:</strong> LOW</p>
+                </div>
+                <div class="skill-card">
+                    <h4>🌐 Web Developer</h4>
+                    <p>Build and maintain Beacon Reach website with landing pages and basic SEO.</p>
+                    <p><strong>Time:</strong> 2-4 hrs/week | <strong>Priority:</strong> LOW</p>
+                </div>
+                <div class="skill-card">
+                    <h4>📊 Data Analyst</h4>
+                    <p>Analyze lead data, track conversion rates, create performance reports.</p>
+                    <p><strong>Time:</strong> 2-3 hrs/week | <strong>Priority:</strong> LOW</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📝 Team Application Form</h2>
+            <form id="beaconForm">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-field">
+                        <label>Full Name:</label>
+                        <input type="text" name="fullName" required>
+                    </div>
+                    <div class="form-field">
+                        <label>Phone Number / WhatsApp:</label>
+                        <input type="text" name="phone" required>
+                    </div>
+                    <div class="form-field">
+                        <label>Email:</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-field">
+                        <label>City / Location:</label>
+                        <input type="text" name="city">
+                    </div>
+                    <div class="form-field">
+                        <label>Current Occupation:</label>
+                        <input type="text" name="occupation">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Role Preference</h3>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="roles" value="Lead Researcher"> Lead Researcher</label>
+                        <label><input type="checkbox" name="roles" value="Outreach Specialist"> Outreach Specialist</label>
+                        <label><input type="checkbox" name="roles" value="Closer / Sales"> Closer / Sales</label>
+                        <label><input type="checkbox" name="roles" value="Social Media / Content"> Social Media / Content</label>
+                        <label><input type="checkbox" name="roles" value="Operations Manager"> Operations Manager</label>
+                        <label><input type="checkbox" name="roles" value="Graphic Designer"> Graphic Designer</label>
+                        <label><input type="checkbox" name="roles" value="Web Developer"> Web Developer</label>
+                        <label><input type="checkbox" name="roles" value="Data Analyst"> Data Analyst</label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Skills & Experience</h3>
+                    <div class="form-field">
+                        <label>Tools you know:</label>
+                        <textarea name="tools" placeholder="Apollo, LinkedIn, Canva, etc."></textarea>
+                    </div>
+                    <div class="form-field">
+                        <label>B2B/Sales/Marketing experience:</label>
+                        <textarea name="experience"></textarea>
+                    </div>
+                    <div class="form-field">
+                        <label>Communication skills:</label>
+                        <select name="communication" required>
+                            <option value="">Choose...</option>
+                            <option>Hindi — Fluent</option>
+                            <option>Hinglish — Fluent</option>
+                            <option>English — Basic</option>
+                            <option>English — Intermediate</option>
+                            <option>English — Fluent</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label>Hours per week available:</label>
+                        <select name="hours" required>
+                            <option value="">Choose...</option>
+                            <option>2-5 hours/week</option>
+                            <option>5-10 hours/week</option>
+                            <option>10-15 hours/week</option>
+                            <option>15+ hours/week</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Motivation & Goals</h3>
+                    <div class="form-field">
+                        <label>Why join Beacon Reach?</label>
+                        <textarea name="motivation"></textarea>
+                    </div>
+                    <div class="form-field">
+                        <label>Short-term goal (6 months):</label>
+                        <input type="text" name="shortTermGoal">
+                    </div>
+                    <div class="form-field">
+                        <label>Long-term goal (2-5 years):</label>
+                        <input type="text" name="longTermGoal">
+                    </div>
+                    <div class="form-field">
+                        <label>Skills you want to learn:</label>
+                        <textarea name="skillsToLearn"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Additional Information</h3>
+                    <div class="form-field">
+                        <label>LinkedIn Profile URL:</label>
+                        <input type="text" name="linkedinProfile" placeholder="linkedin.com/in/...">
+                    </div>
+                    <div class="form-field">
+                        <label>Portfolio / Work samples:</label>
+                        <textarea name="portfolio"></textarea>
+                    </div>
+                    <div class="form-field">
+                        <label>Anything else?</label>
+                        <textarea name="additional"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">✅ Submit Application</button>
+            </form>
+        </div>
+
+        <div class="section">
+            <h2>📞 Contact</h2>
+            <p><strong>Founder:</strong> Umesh Magar</p>
+            <p><strong>Location:</strong> Talawade, Pune, India</p>
+            <p><strong>Available:</strong> 7-9 AM & 5-8 PM</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('beaconForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ Form submitted! Umesh will review your application soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
